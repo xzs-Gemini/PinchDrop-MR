@@ -1,0 +1,45 @@
+# Local Unity state and build output
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/UserSettings/
+/Verification/
+/MemoryCaptures/
+/Recordings/
+.gradle/
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.user
+*.log
+*.apk
+*.aab
+*.unitypackage
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Embedded dependencies and PICO-generated prefabs
+/Packages/*
+!/Packages/manifest.json
+!/Packages/packages-lock.json
+/Assets/Resources/PXR_DebuggerPanel.prefab*
+/Assets/Resources/PXR_PICODebugger.prefab*
+
+# Local signing and environment files
+*.keystore
+*.jks
+*.pem
+*.p12
+*.pfx
+*.key
+.env
+.env.*
+local.properties
+keystore.properties

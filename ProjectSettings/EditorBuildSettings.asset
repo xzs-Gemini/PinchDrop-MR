@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/PinchDropMR.unity
+    guid: 1690c9fe46163d54bb6a08ffc1305049
+  - enabled: 0
+    path: Assets/Scenes/PICO_TestScene.unity
+    guid: c5ccc782fdfb69d4488b6408d73f27cb
+  - enabled: 0
+    path: Assets/Scenes/MainScene.unity
+    guid: 80abe13dcdb61e049945f726be43e868
+  m_configObjects:
+    Unity.XR.PXR.Settings: {fileID: 11400000, guid: 74e8207587f8e83469f0dc603159270e, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 6452cba081c6ad14387cca09e605fd1e, type: 2}
